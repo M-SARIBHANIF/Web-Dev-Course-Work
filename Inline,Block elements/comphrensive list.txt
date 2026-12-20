@@ -1,0 +1,81 @@
+Block-level Elements:
+---------------------
+<address>      - Defines contact information for the author/owner of a document.
+<article>      - Represents a self-contained piece of content (e.g., blog post).
+<aside>        - Contains content indirectly related to the main content (e.g., sidebar).
+<blockquote>   - Indicates a section quoted from another source.
+<canvas>       - Used to draw graphics via scripting (usually JavaScript).
+<dd>           - Defines a description/value in a description list (<dl>).
+<div>          - Generic container for flow content, used for layout and styling.
+<dl>           - Description list; contains <dt> and <dd> elements.
+<dt>           - Defines a term/name in a description list.
+<fieldset>     - Groups related elements in a form.
+<figcaption>   - Caption for a <figure> element.
+<figure>       - Specifies self-contained content, like images or diagrams.
+<footer>       - Defines a footer for a section or page.
+<form>         - Container for interactive controls to submit information.
+<h1>-<h6>      - Headings, <h1> is the highest level, <h6> the lowest.
+<header>       - Represents introductory content or navigation links.
+<hr>           - Horizontal rule; creates a thematic break.
+<li>           - List item in <ul>, <ol>, or <menu>.
+<main>         - Specifies the main content of a document.
+<nav>          - Contains navigation links.
+<noscript>     - Content for users with scripts disabled.
+<ol>           - Ordered list (numbered).
+<p>            - Paragraph.
+<pre>          - Preformatted text, preserves whitespace and line breaks.
+<section>      - Defines a section in a document.
+<table>        - Table for tabular data.
+<tfoot>        - Footer group in a table.
+<ul>           - Unordered list (bulleted).
+<video>        - Embeds video content.
+
+Inline Elements:
+----------------
+<a>            - Hyperlink to another page or resource.
+<abbr>         - Abbreviation or acronym, with optional explanation.
+<acronym>      - Deprecated; use <abbr> instead.
+<b>            - Bold text, without extra importance.
+<bdo>          - Bi-directional override for text direction.
+<big>          - Deprecated; made text larger.
+<br>           - Line break.
+<button>       - Clickable button.
+<cite>         - Reference to a creative work (e.g., book, website).
+<code>         - Inline code snippet.
+<dfn>          - Defines a term.
+<em>           - Emphasized text (usually italic).
+<i>            - Italic text, without extra importance.
+<img>          - Embeds an image.
+<input>        - Input field for user data.
+<kbd>          - Keyboard input.
+<label>        - Label for an <input> element.
+<map>          - Image map for clickable areas.
+<mark>         - Highlighted text.
+<meter>        - Scalar measurement within a known range.
+<output>       - Output of a calculation or user action.
+<progress>     - Progress bar.
+<q>            - Short inline quotation.
+<ruby>         - Ruby annotation (East Asian typography).
+<s>            - Strikethrough text.
+<samp>         - Sample output from a program.
+<select>       - Drop-down list.
+<small>        - Smaller text.
+<span>         - Generic inline container for styling.
+<strong>       - Important text (usually bold).
+<sub>          - Subscript text.
+<sup>          - Superscript text.
+<template>     - Holds client-side content not rendered when page loads.
+<textarea>     - Multi-line text input.
+<time>         - Date/time value.
+<u>            - Underlined text.
+<var>          - Variable in mathematical expression or programming context.
+<wbr>          - Optional line break
+
+Block elements are HTML tags that start on a new line and take up the full width available, stacking vertically. Examples include <div>, <p>, and <h1>. They are used for structuring the main layout of a page.
+
+Inline elements, on the other hand, do not start on a new line and only take up as much width as necessary. They flow within block elements and stack horizontally. Examples include <a>, <span>, and <img>. Inline elements are used for formatting or linking text within blocks.
+
+In your code:
+
+<p> and <div> are block elements—they each start on a new line.
+<a> and <span> are inline elements—they appear within lines and do not break the flow of text.

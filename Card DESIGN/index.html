@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Design</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yarndings+20&display=swap');
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .card{
+            width: 220px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .image{
+            padding: 5px;
+        }
+        .image img{
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .content{
+            padding: 10px;
+            font-family: "Roboto", sans-serif;
+        }
+        .content h3{
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        .content h3{
+            margin-bottom: 10px;
+        }
+        .content p{
+            font-size: 14px;
+            color: #555;
+        }
+        .capsules{
+            margin-bottom: 25px;
+        }
+        .capsule{
+            border: 1px solid #8f8c8c;
+            border-radius: 20px;
+            padding: 2px 6px;
+            font-size: 12px;
+        }
+        .button{
+            margin-top: 15px;
+            text-align: center;
+        }
+        .button button{
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="image">
+            <img class="card-image" width="188" src="image.jpg" alt="Card Image">
+        </div>
+
+        <div class="content">
+            <div class="capsules">
+                <span class="capsule">Category 1</span>
+                <span class="capsule">Category 2</span>
+            </div>
+            <h3>Card Title</h3>
+            <p>This is a description of the card. 
+            It provides additional information about 
+            the content of the card.
+            </p>
+            <div class="button"><button>Submit</button></div>
+        </div>
+        
+    </div>
+</body>
+</html>

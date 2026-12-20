@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --primary-color: #333;
+            --secondary-color: #fff;
+            --background-color: #c06565;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            /* box-sizing: border-box; */
+        }
+        nav {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            padding: 10px;
+        }
+        ul {
+            list-style: none;
+            display: inline;
+        }
+        li {
+            display: inline;
+        }
+        a{
+            color: var(--secondary-color);
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        .content {
+            padding: 20px 20px 0;
+            background-color: var(--background-color);
+            height: 100vh;
+        }
+        .div1 {
+            width: 500px;
+            height: 500px;
+            background-color: var(--primary-color);
+            display: inline-block;
+            margin: 0 700px 0 0;
+        }
+        .div2 {
+            width: 500px;
+            height: 500px;
+            background-color: var(--secondary-color);
+            display: inline-block;
+            margin: 0 0 0 100px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <div class="div1"></div>
+        <div class="div2"></div>
+    </div>
+</body>
+</html>

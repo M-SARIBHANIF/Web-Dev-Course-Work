@@ -1,0 +1,52 @@
+<!-- 
+Core Web Vitals are a set of metrics defined by Google to measure real-world user experience for web performance. 
+They focus on loading speed (LCP), interactivity (FID), and visual stability (CLS), and are important for SEO and user satisfaction.
+-->
+<!-- 
+Good SEO practices include using descriptive titles, meta tags, semantic HTML, fast loading times, mobile-friendly design, and quality content. 
+These help improve search engine rankings and user experience.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Core Web Vitals and SEO best practices">
+    <title>cwv and seo, forms</title>
+</head>
+<body>
+    <form action="">
+        <label for="tx1">Input box 1 (required, autofocus, pattern):</label>
+        <input type="text" id="tx1" name="cwv" placeholder="Core Web Vitals" required autofocus pattern="[A-Za-z\s]+">
+        <div>
+            <label>Gender:</label>
+            <!-- Gender radio buttons example (required) -->
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </div>
+        <div>
+            <!-- Checkbox example (checked by default) -->
+            <label for="subscribe">Subscribe to newsletter</label>
+            <input type="checkbox" id="subscribe" name="subscribe" value="yes" checked>
+        </div>
+        <div>
+            <!-- Select example (required) -->
+            <label for="country">Country:</label>
+            <select id="country" name="country" required>
+                <option value="">Select your country</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="canada">Canada</option>
+            </select>
+        </div>
+        <div>
+            <label for="comments">Comments (maxlength 100):</label>
+            <textarea id="comments" name="comments" rows="4" cols="50" maxlength="100" placeholder="Enter your comments here..."></textarea>
+        </div>
+    </form>
+</body>
+</html>
+<!-- USE DIV INSTED OF BR TAG IT BLOATS HTML -->

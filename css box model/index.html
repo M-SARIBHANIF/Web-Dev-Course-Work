@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Box Model</title>
+    <style>
+        /* 
+         Margin collapse (brief):
+         - Vertical margins of adjacent block-level elements can collapse into one.
+         - When two margins meet, the resulting margin is the larger of the two (not their sum).
+         - Common cases: adjacent siblings, and a parent with its first/last child.
+         - To prevent collapse: add padding or border, set overflow (e.g., overflow: auto), 
+           or create a new formatting context (e.g., display: flow-root or flex).
+        */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            background-color: lightblue;
+        }
+        .box1 {
+            color: red;
+            padding: 10px;
+            border: 5px solid black;
+            margin: 25px;
+            box-sizing: border-box;
+        }
+        .box2 {
+            color: green;
+            padding: 10px;
+            border: 5px solid rgb(113, 122, 211);
+            margin: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">
+        i am a box model
+    </div>
+    <div class="box box2">
+        i am a box model
+    </div>
+</body>
+</html>

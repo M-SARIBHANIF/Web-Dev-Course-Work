@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline,Block elements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <p>Lorem ipsum dolor sit.</p>
+    <a href="">sample ancker tag</a>
+    <div>Lorem ipsum dolor sit.</div>
+    <span>Lorem ipsum dolor sit amet consectetur adipisicing.</span><a href="">Lorem ipsum dolor sit amet consectetur
+        adipisicing.</a>
+
+    <h1>Practice</h1>
+    <form action="" method="post">
+        <h2>User Information</h2>
+        <div>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+        </div>
+
+        <div>
+            <Label for="country">Select Counrty</Label>
+            <Select name="country" id="country">
+                <option value="">Country</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="uae">UAE</option>
+                <option value="china">China</option>
+            </Select>
+        </div>
+
+        <div>
+            <label for="pin">Enter Pin:</label>
+            <input type="text" id="pin" name="pin" pattern="\d{4}" title="Pin must be exactly 4 digits" required>
+        </div>
+        <!-- The title attribute provides additional information about an element. 
+         When a user hovers over the element, 
+         a tooltip with the title text appears. In form inputs, it can also display 
+         a message when validation fails, helping users understand the required format. -->
+    </form>
+</body>
+
+</html>

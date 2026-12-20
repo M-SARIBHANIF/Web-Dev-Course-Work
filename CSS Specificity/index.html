@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Specificity</title>
+    <style>
+        /* Specificity: (0,0,1) - 1 element selector */
+        h1{
+            color: blue;
+        }
+        
+        /* Specificity: (0,1,1) - 1 class + 1 element selector */
+        h1 .cred {
+            color: red;
+        }
+        
+        /* Specificity: (0,1,0) + !important - 1 class selector with !important flag */
+        /* !important overrides all other styles */
+        .cpurple {
+            color: purple !important;
+        }
+        
+        /* Specificity: (0,1,0) - 1 class selector */
+        .yellow {
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <!-- Inline style has highest specificity (1,0,0), but .cpurple !important wins -->
+    <!-- Final color: purple (from .cpurple with !important) -->
+    <h1 class="yellow cred cpurple" style="color: aquamarine;">Hello, World!</h1>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        :root{
+            --primary-color: #3498db;
+            --primary-color-secondary: #061925;
+            --default-padding: 20px;
+        }
+        /* div:first-child {
+            --primary-color: #3498db;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+        } */
+        .nav {
+            background-color: var(--primary-color);
+            color: white;
+            padding: var(--default-padding);
+            margin-bottom: 20px;
+        }
+        ul{
+            display: flex;
+        }
+        ul li{
+            margin-right: 20px;
+        }
+        .container {
+            --primary-color-secondary: #061925; /* This will override the value defined in :root for this specific element and its children */ 
+            background-color: var(--primary-color-secondary,green); /* This will use the value defined in :root if --primary-color-secondary is not defined for this element */
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="div nav">
+        <ul>
+            <li>CSS Variables, also known as Custom Properties, allow you to store values that can be reused throughout your CSS. They are defined using the -- prefix and can be accessed using the var() function.</li>
+            <li>To define a CSS variable, you can use the following syntax: --variable-name: value;</li>
+            <li>Once defined, you can use the variable in your CSS by referencing it with the var() function. For example: color: var(--primary-color);</li>
+            <li>CSS variables can be scoped to specific elements or globally. If you define a variable on the :root selector, it will be available throughout the entire document.</li>
+            <li>CSS variables can also be updated dynamically using JavaScript, allowing for more interactive and responsive designs.</li>
+        </ul>
+    </div>
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam maiores reiciendis architecto accusantium illo earum soluta quis cumque, dolores minus ad perferendis deserunt magnam dolorem rem commodi numquam! Laudantium 
+        temporibus aliquid hic tempore voluptatibus eum suscipit unde dignissimos saepe earum itaque, consequatur sed harum excepturi?
+    </div>
+</body>
+</html>
